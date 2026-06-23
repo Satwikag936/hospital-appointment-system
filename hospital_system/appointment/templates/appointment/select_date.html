@@ -1,0 +1,11 @@
+<h2 style="text-align: center;">Select a Date with Dr. {{ doctor.name }}</h2>
+
+<div style="text-align: center;">
+    {% for d in dates %}
+        <form method="get" action="{% url 'slots' doctor.id d %}" style="margin: 10px;">
+            <button type="submit" style="padding: 12px 24px; font-size: 18px; background-color: #17a2b8; color: white; border: none; border-radius: 8px;">
+                {{ d }}
+            </button>
+        </form>
+    {% endfor %}
+</div>

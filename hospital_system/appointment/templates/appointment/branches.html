@@ -1,0 +1,18 @@
+{% load static %}
+<h2 style="text-align: center;">Select a Department / Doctor</h2>
+
+<!-- Image above buttons -->
+<div style="text-align: center; margin-bottom: 20px;">
+    <img src="{% static 'images/departments.jpeg' %}" alt="Departments" style="width: 400px; border-radius: 12px;">
+</div>
+
+<!-- Buttons centered -->
+<div style="text-align: center;">
+    {% for doc in doctors %}
+        <form method="get" action="{% url 'select_date' doc.id %}" style="display: inline-block; margin: 10px;">
+            <button type="submit" style="padding: 12px 24px; font-size: 16px; background-color: #007bff; color: white; border: none; border-radius: 8px;">
+                {{ doc.specialization }} – Dr. {{ doc.name }}
+            </button>
+        </form>
+    {% endfor %}
+</div>

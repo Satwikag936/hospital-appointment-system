@@ -1,0 +1,19 @@
+<script>
+    alert("Important: Please note that you may be checked up to 30 minutes later than your slot.");
+</script>
+
+<h2>Appointment Confirmed</h2>
+<p><strong>Name:</strong> {{ name }}</p>
+<p><strong>Doctor:</strong> Dr. {{ doctor.name }}</p>
+<p><strong>Date:</strong> {{ date }}</p>
+<p><strong>Time:</strong> {{ time }}</p>
+<p><strong>Email:</strong> {{ email }}</p>
+<p><strong>Phone:</strong> {{ phone }}</p>
+
+<hr>
+
+<p style="color:red; font-weight:bold;">
+    ⚠ Note: You may be called for check-up up to <u>30 minutes later</u> than your scheduled time.
+</p>
+
+<a href="{% url 'home' %}">Back to Home</a>

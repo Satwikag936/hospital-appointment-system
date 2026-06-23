@@ -1,0 +1,8 @@
+<h2>Select a Department / Doctor</h2>
+
+{% for doc in doctors %}
+    <form method="get" action="{% url 'select_date' doc.id %}">
+        <button type="submit">{{ doc.specialization }} – Dr. {{ doc.name }}</button>
+    </form>
+    <br>
+{% endfor %}

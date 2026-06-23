@@ -1,0 +1,26 @@
+<h2 style="text-align: center;">Booking for {{ slot_time }} on {{ date }}</h2>
+
+<div style="text-align: center;">
+    <form method="post" style="display: inline-block; text-align: left; padding: 20px; border: 1px solid #ccc; border-radius: 8px;">
+        {% csrf_token %}
+        
+        <label>Name:</label><br>
+        <input type="text" name="name" required style="width: 250px; padding: 5px;"><br><br>
+
+        <label>Age:</label><br>
+        <input type="number" name="age" required style="width: 250px; padding: 5px;"><br><br>
+
+        <label>Phone:</label><br>
+        <input type="text" name="phone" required style="width: 250px; padding: 5px;"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required style="width: 250px; padding: 5px;"><br><br>
+
+        <label>Problem:</label><br>
+        <textarea name="problem" required style="width: 250px; height: 60px; padding: 5px;"></textarea><br><br>
+
+        <button type="submit" style="background-color: blue; color: white; padding: 8px 16px; border: none; border-radius: 4px;">
+            Confirm Appointment
+        </button>
+    </form>
+</div>

@@ -1,0 +1,21 @@
+<h2 style="text-align: center;">Available Slots on {{ date }} for Dr. {{ doctor.name }}</h2>
+
+<div style="text-align: center;">
+    <ul style="list-style-type: none; padding: 0;">
+        {% for slot, booked in slots %}
+            <li style="margin: 10px 0;">
+                {% if slot >= "13:00" and slot < "14:00" %}
+                    <span style="font-size: 16px; color: orange;"><strong>{{ slot }} – Lunch Time</strong></span>
+                {% elif booked %}
+                    <span style="font-size: 16px; color: red;">{{ slot }} – <strong>Booked</strong></span>
+                {% else %}
+                    <a href="{% url 'patient_form' doctor.id slot date %}">
+                        <button style="padding: 10px 20px; font-size: 16px; background-color: #28a745; color: white; border: none; border-radius: 6px;">
+                            {{ slot }}
+                        </button>
+                    </a>
+                {% endif %}
+            </li>
+        {% endfor %}
+    </ul>
+</div>

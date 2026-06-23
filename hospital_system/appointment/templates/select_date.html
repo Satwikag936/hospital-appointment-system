@@ -1,0 +1,8 @@
+<h2>Select a Date with Dr. {{ doctor.name }}</h2>
+
+{% for d in dates %}
+    <form method="get" action="{% url 'slots' doctor.id d %}">
+        <button type="submit">{{ d }}</button>
+    </form>
+    <br>
+{% endfor %}

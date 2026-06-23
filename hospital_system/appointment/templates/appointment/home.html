@@ -1,0 +1,18 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Appointment System</title>
+</head>
+<body>
+    <center>
+        <h1>Welcome to Our Hospital</h1>
+        <h4>Timings:9:00AM TO 9:00PM</h4>
+        <img src="{% static 'images/hospital.jpg' %}" alt="Hospital" width="400"><br><br>
+        <a href="{% url 'branch_list' %}">
+            
+            <button style="padding: 14px 28px; font-size: 18px; background-color: #4CAF50; color: white; border: none; border-radius: 8px;">Book Appointment</button>
+        </a>
+    </center>
+</body>
+</html>

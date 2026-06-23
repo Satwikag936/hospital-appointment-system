@@ -1,0 +1,15 @@
+<h2>Available Slots on {{ date }} for Dr. {{ doctor.name }}</h2>
+
+<ul>
+    {% for slot, booked in slots %}
+        <li>
+            {% if booked %}
+                {{ slot }} – <strong>Booked</strong>
+            {% else %}
+                <a href="{% url 'patient_form' doctor.id slot date %}">
+                    <button>{{ slot }}</button>
+                </a>
+            {% endif %}
+        </li>
+    {% endfor %}
+</ul>

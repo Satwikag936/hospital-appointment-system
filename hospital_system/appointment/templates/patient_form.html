@@ -1,0 +1,11 @@
+<h2>Booking for {{ slot_time }} on {{ date }}</h2>
+
+<form method="post">
+    {% csrf_token %}
+    Name: <input type="text" name="name" required><br>
+    Age: <input type="number" name="age" required><br>
+    Phone: <input type="text" name="phone" required><br>
+    Email: <input type="email" name="email" required><br>
+    Problem: <textarea name="problem" required></textarea><br>
+    <button type="submit">Confirm Appointment</button>
+</form>
